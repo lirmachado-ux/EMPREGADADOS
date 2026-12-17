@@ -1,0 +1,8 @@
+project: lakehouse-sismico
+source: usgs
+year: 2025
+min_magnitude: 2.5
+api_base: https://earthquake.usgs.gov/fdsnws/event/1
+landing_root: data/landing/terremotos
+bronze_table: sismos.bronze.terremotos_raw
+checkpoint_root: /Volumes/sismos/bronze/checkpoints
